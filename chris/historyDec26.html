@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colonial Foundations Study</title>
+<meta name="claude:search" content="A study site for a Unit 3 Colonial Foundations history review. Students read question-and-answer cards with highlighted key words and memory tips, sorted into People, Concepts, Places and Short Answer, then take a multiple-choice practice quiz with instant feedback. It looks like a highlighted notebook with a drawn map of the Triangular Trade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, clear, encouraging — a student's own study notebook
+   IDEA: a highlighted notebook page; key words look swiped with a yellow highlighter
+   PICTURE: a drawn Atlantic map of the Triangular Trade (Europe, Africa, Americas)
+   COLOUR and TYPE: Atlantic teal dominant, paper white support, highlighter yellow accent; Baloo 2 + Nunito
+   LAYOUT: teal band header with map, tabs, filter chips, one column of cards; quiz as one card at a time */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1d22);--ink:light-dark(#14262b,#e8f1f2);--soft:light-dark(#4c6268,#a9bfc3);--teal:light-dark(#0e5a6b,#0b4855);--card:light-dark(#f4f9fa,#132a31);--line:light-dark(#d5e5e8,#24434b);--hi:light-dark(#ffe45c,#ffe45c);--hiInk:#1b1b10;--good:light-dark(#1d7a46,#5fd690);--bad:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+mark{background:linear-gradient(transparent 12%,var(--hi) 12%,var(--hi) 88%,transparent 88%);color:var(--hiInk);padding:0 .15em;border-radius:3px;font-weight:800}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--teal);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px) 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,50px);font-weight:800}
+.hero p{margin:10px 0 0;color:#d6eef2;max-width:40ch}
+.map{width:100%;height:auto;display:block}
+.tabs{display:flex;gap:8px;margin-top:24px}
+.tab{flex:1;max-width:200px;min-height:48px;border:0;border-radius:14px 14px 0 0;background:#0a4552;color:#cfe7ec;font-weight:800;font-size:18px}
+.tab[aria-selected=true]{background:var(--bg);color:var(--ink)}
+@media(max-width:640px){.hero .wrap{grid-template-columns:1fr}.map{max-width:440px;margin:0 auto}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Colonial Foundations</h1>
+      <p>Unit 3 review. Read the cards, focus on the <mark>highlighted words</mark>, then test yourself with the quiz.</p>
+    </div>
+    <svg class="map" viewBox="0 0 440 260" role="img" aria-label="Map of the Triangular Trade: manufactured goods from Europe to Africa, enslaved Africans from Africa to the Americas (the Middle Passage), cash crops from the Americas to Europe">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffe45c"/></marker></defs>
+      <rect x="0" y="0" width="440" height="260" rx="18" fill="#0a4552"/>
+      <text x="215" y="150" fill="#5fa3b1" font-size="15" font-family="Nunito" font-style="italic" text-anchor="middle">Atlantic Ocean</text>
+      <path d="M40 40 Q90 30 120 60 Q140 95 125 120 Q150 150 140 190 Q120 240 100 250 L85 250 Q95 200 80 170 Q50 140 55 110 Q30 80 40 40z" fill="#3f8f6b" stroke="#6cc39a" stroke-width="2"/>
+      <path d="M300 30 Q345 20 380 35 Q395 55 370 70 Q340 80 315 75 Q295 60 300 30z" fill="#3f8f6b" stroke="#6cc39a" stroke-width="2"/>
+      <path d="M300 100 Q350 90 385 110 Q405 150 385 185 Q365 230 340 245 Q320 215 315 180 Q290 150 300 100z" fill="#3f8f6b" stroke="#6cc39a" stroke-width="2"/>
+      <g font-family="Baloo 2" font-weight="800" fill="#fff" font-size="16" text-anchor="middle">
+        <text x="88" y="98">Americas</text><text x="342" y="56">Europe</text><text x="350" y="160">Africa</text>
+      </g>
+      <g fill="none" stroke="#ffe45c" stroke-width="3" marker-end="url(#ar)">
+        <path d="M325 80 Q330 92 330 102"/>
+        <path d="M300 160 Q220 185 140 165"/>
+        <path d="M135 70 Q215 30 292 48"/>
+      </g>
+      <g font-family="Nunito" font-weight="800" font-size="12" fill="#fff" text-anchor="middle">
+        <text x="215" y="34">3. Cash crops</text>
+        <text x="220" y="198">2. Enslaved Africans</text>
+        <text x="220" y="213" fill="#ffe45c">(Middle Passage)</text>
+        <text x="392" y="92" text-anchor="end">1. Goods</text>
+      </g>
+    </svg>
+  </div>
+  <div class="wrap tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-study" aria-selected="true">Study</button>
+    <button class="tab" role="tab" id="tab-quiz" aria-selected="false">Quiz</button>
+  </div>
+</header>
+
+<style>
+main{padding:24px max(5vw,16px) 64px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:700}
+.chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.search{flex:1 1 220px;min-height:44px;font:inherit;font-size:16px;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.toggle{display:flex;gap:8px;align-items:center;font-weight:700;color:var(--soft);min-height:44px}
+.toggle input{width:22px;height:22px;accent-color:var(--teal)}
+.sec{margin:28px 0 10px;font-size:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:12px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card .a p{margin:0 0 8px}
+.card ul{margin:4px 0 8px;padding-left:22px}
+.tip{display:flex;gap:10px;align-items:flex-start;margin-top:10px;padding:10px 12px;border-radius:12px;background:light-dark(#fff8cc,#2c2a12);font-size:15px}
+.tip svg{flex:none;margin-top:2px}
+.reveal{display:none;min-height:44px;border:2px dashed var(--line);background:transparent;color:var(--soft);border-radius:12px;width:100%;font-weight:800}
+.hide .card:not(.open) .a{display:none}.hide .card:not(.open) .reveal{display:block}
+.empty{color:var(--soft);padding:20px 0}
+</style>
+<main>
+  <section id="study">
+    <div class="tools">
+      <div id="chips" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+      <input class="search" id="q" type="search" placeholder="Search (e.g. Tubman, tobacco)" aria-label="Search cards">
+      <label class="toggle"><input type="checkbox" id="hide"> Hide answers (self-test)</label>
+    </div>
+    <div id="cards"></div>
+  </section>
+
+<style>
+#quiz{display:none}
+.qbox{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.qtop{display:flex;justify-content:space-between;gap:12px;color:var(--soft);font-weight:800;font-size:15px}
+.bar{height:10px;border-radius:99px;background:var(--line);margin:10px 0 18px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--hi);transition:width .3s}
+.qbox h2{font-size:clamp(22px,4vw,28px);margin-bottom:16px}
+.opt{display:block;width:100%;text-align:left;min-height:52px;margin-bottom:10px;padding:12px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.right{border-color:var(--good);background:light-dark(#e3f6ea,#123524)}
+.opt.wrong{border-color:var(--bad);background:light-dark(#fde7e5,#3a1614)}
+.fb{margin:6px 0 14px;font-size:16px}.fb b{color:var(--good)}.fb b.x{color:var(--bad)}
+.next{min-height:48px;padding:0 24px;border:0;border-radius:14px;background:var(--teal);color:#fff;font-weight:800;font-size:17px}
+.big{font-family:"Baloo 2";font-size:clamp(48px,10vw,72px);font-weight:800;line-height:1}
+.review{margin-top:18px}.review li{margin-bottom:8px}
+</style>
+  <section id="quiz">
+    <div class="qbox" id="qbox"></div>
+  </section>
+</main>
+
+<script>
+{
+const T='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21h6M10 18h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z" fill="#ffe45c" stroke="#8a7400" stroke-width="1.5"/></svg>';
+const h=s=>s.replace(/\*\*(.+?)\*\*/g,'<mark>$1</mark>');
+const C=[
+// PEOPLE
+['People','Who were colonists?',['People who **left Europe** (mostly **England**) to **settle and live in the colonies** of North America.','They built towns, farmed and traded, but they were still **ruled by England**.'],'Colon-IST = someone who lives in a COLONY.'],
+['People','Who were enslaved people?',['People, mostly **Africans** and their children, who were **taken against their will** and **forced to work without pay**.','They were treated as **property**, had **no freedom**, and could be bought and sold.'],'Enslaved = no choice, no pay, no freedom.'],
+['People','Who were enslavers?',['People who **owned and controlled enslaved people** and **forced them to work**.','Many were **plantation owners** in the South, but merchants, ship captains and townspeople in the North enslaved people too.'],'Enslaver = the one who did the enslaving.'],
+['People','Who was Harriet Tubman?',['An **enslaved woman from Maryland** who **escaped to freedom** in 1849.','She **went back about 13 times** to lead around **70 people** to freedom on the **Underground Railroad**.','She was called **"Moses"** and said she **never lost a passenger**. Later she was a scout and spy in the Civil War.'],'Think "Moses" leading her people to freedom.'],
+['People','What did it mean to be an abolitionist?',['An abolitionist wanted to **abolish (end) slavery**.','They gave **speeches**, wrote **newspapers and books**, and helped people escape on the **Underground Railroad**.','Famous abolitionists: **Frederick Douglass**, **Harriet Tubman**, William Lloyd Garrison.'],'ABOLISH-ionist = wants to ABOLISH slavery.'],
+['People','Who were John Winthrop and Roger Williams? What were their views on government?',['**John Winthrop**: **Puritan leader** and **governor of Massachusetts Bay Colony**. He wanted a **"city upon a hill"**, a model community, where **church and government worked together** and everyone followed Puritan rules.','**Roger Williams**: a minister who **disagreed**. He believed in **separation of church and state** and **religious freedom** for everyone, and said land should be **bought fairly from Native Americans**.','Williams was **banished** from Massachusetts and **founded Rhode Island** (Providence, 1636).'],'Winthrop = "church + government WITH each other." Williams = "Rhode Island, religion is your choice."'],
+['People','Explain separation of church and state.',['Keeping **religion and government separate**.','The government **can\'t force** people to follow a religion or **punish them for their beliefs**, and religious rules are not the colony\'s laws.','**Roger Williams** was a big supporter of this idea.'],'Picture a wall: church on one side, government on the other.'],
+['People','Define persecution and utopia.',['**Persecution**: being **treated cruelly or unfairly** because of who you are or **what you believe**, such as your religion.','**Utopia**: an **imagined perfect place or society**.','The Pilgrims and Puritans faced persecution in England and hoped to build a better, almost perfect community in America.'],'Persecution = punished for beliefs. Utopia = perfect place.'],
+// CONCEPTS
+['Concepts','What was the Triangle Trade?',['A **three-part trade route across the Atlantic Ocean** connecting **Europe, Africa and the Americas**.','<ul><li>Leg 1: Europe ➝ Africa: **manufactured goods** (guns, cloth, iron, rum)</li><li>Leg 2: Africa ➝ Americas: **enslaved Africans** (the **Middle Passage**)</li><li>Leg 3: Americas ➝ Europe: **raw materials and cash crops** (sugar, tobacco, cotton, rice)</li></ul>'],'Look at the map at the top: GOODS ➝ PEOPLE ➝ CROPS.'],
+['Concepts','What was the Middle Passage? What was it like for people enslaved on the ship?',['The Middle Passage was the **forced voyage of enslaved Africans across the Atlantic** from **Africa to the Americas**. It was the **middle (second) leg** of the Triangle Trade.','People were **chained** and **packed tightly below deck** with almost no room to move, **little food or water**, heat and darkness.','**Disease spread** quickly and **many people died**, about **1 in 7** (roughly 15%). Some resisted by **revolting or refusing to eat**.'],'MIDDLE Passage = the MIDDLE side of the triangle.'],
+['Concepts','What was the difference between indentured servitude and slavery?',['**Indentured servant**: **agreed** to work for **4 to 7 years** to pay for the trip to America, then became **free**.','**Slavery**: **forced**, **for life**, **no pay**, and the **children were enslaved too**. Enslaved people were treated as property.'],'Indentured = "in for a while." Slavery = for life.'],
+['Concepts','What was it like to be enslaved? What were the conditions of slavery?',['Enslaved people **worked from sunrise to sunset** doing hard labor in fields and homes, with **no pay**.','They had **poor food, clothing and housing** (small, crowded cabins) and faced **harsh punishments** like whipping.','**Families could be split apart and sold**, and they were usually **not allowed to learn to read or write**.','Even so, they kept their **culture, music, faith and families** alive.'],'No pay, no freedom, families split.'],
+['Concepts','What did abolitionists and enslaved people do to resist slavery?',['**Enslaved people**: **escaped** (Underground Railroad), **worked slowly**, **broke tools**, pretended to be sick, secretly **learned to read**, and some led **revolts** like the **Stono Rebellion** (South Carolina, 1739).','**Abolitionists**: gave **speeches**, printed **newspapers and books**, signed **petitions**, and hid people in **safe houses**.'],'Resist = run, slow down, speak out.'],
+['Concepts','What is the difference between slavery in the New England/Middle Colonies and the Southern Colonies?',['**North (New England and Middle)**: **fewer enslaved people**. They worked in **homes, shops, docks, ships and small farms**, often in **towns and cities**.','**South**: **many more enslaved people**, working on **large plantations** growing **cash crops**. In some southern colonies, like South Carolina, enslaved people were **the majority**. The work was often **harsher**.','Slavery existed in **all 13 colonies** and was cruel everywhere.'],'North = fewer, in towns. South = many, on plantations.'],
+['Concepts','What is an economy?',['The way a place **makes, buys, sells and trades goods and services**, or how people **make money** and get what they need.'],'Economy = money + jobs + trade.'],
+['Concepts','What was the difference between the economies of the New England, Middle and Southern Colonies?',['<ul><li>**New England**: rocky soil and cold winters, so **fishing, whaling, shipbuilding, lumber and trade**</li><li>**Middle**: good soil, the **"breadbasket colonies"**: **wheat, corn and grains**, plus livestock and trade</li><li>**Southern**: warm weather and rich soil, so **plantations** growing **cash crops: tobacco, rice and indigo**</li></ul>'],'New England = ships and fish. Middle = bread. South = plantations.'],
+['Concepts','What are cash crops? Give a definition and examples.',['Crops grown **to sell for money (profit)**, not to eat at home.','Examples: **tobacco, rice, indigo, sugar and cotton**.'],'CASH crop = grown for CASH.'],
+// PLACES
+['Places','What was the colony of Roanoke? What happened to it?',['The **first English colony attempt** in North America (1585, then 1587), on **Roanoke Island, North Carolina**, led by **Governor John White**.','White sailed **back to England for supplies**, but a war with Spain delayed him. When he returned **3 years later (1590)**, everyone was **gone**.','He found **"CROATOAN"** carved on a post and **"CRO"** on a tree. It is called the **"Lost Colony"** because no one knows for sure what happened.'],'Roanoke = the LOST colony. Clue: CROATOAN.'],
+['Places','Which were the first two successful British colonies in the Americas?',['**Jamestown, Virginia (1607)**, the first permanent English settlement.','**Plymouth, Massachusetts (1620)**, settled by the Pilgrims.'],'J before P: Jamestown 1607, then Plymouth 1620.'],
+['Places','Which plant helped the colony of Jamestown to succeed?',['**Tobacco**. **John Rolfe** grew it and sold it in England, which made the colony **money**.'],'Jamestown got rich on tobacco.'],
+['Places','What motivated people to leave England and settle in Plymouth? What were they looking for?',['The **Pilgrims** wanted **religious freedom**. They were **persecuted** for not following the **Church of England**.','They sailed on the **Mayflower** in **1620** to worship their own way and start a new life.'],'Pilgrims came to pray their own way.'],
+['Places','Which ocean did colonists travel across from England to the Americas?',['The **Atlantic Ocean**.'],'Atlantic = between America and England.'],
+['Places','How many colonies did the British eventually establish?',['**13 colonies**, grouped into **New England, Middle and Southern** colonies.'],'13 colonies = 13 stripes on the U.S. flag.'],
+['Places','Which continent were Black men, women and children taken from, forced onto ships and enslaved?',['**Africa**, mostly **West Africa**.'],'Africa ➝ Middle Passage ➝ Americas.'],
+['Places','What was a plantation?',['A **very large farm**, mostly in the **South**, that grew **cash crops** and used the forced labor of **many enslaved people**.'],'Plantation = huge farm + cash crops.'],
+// SHORT ANSWER
+['Short Answer','Describe the Underground Railroad: its purpose, who was involved, and how it worked.',['The Underground Railroad was a **secret network** of people, routes and **safe houses** that helped **enslaved people escape to freedom**. It was **not underground and not a real railroad**; the name was a code. Its purpose was to help freedom seekers reach **free states in the North and Canada**. **Conductors**, like **Harriet Tubman**, guided people along the way. **Stations** were homes, barns and churches where people could hide, rest and eat. Helpers included **free Black people, formerly enslaved people, Quakers and other abolitionists**. Freedom seekers usually **traveled at night**, followed the **North Star**, and used **songs and code words** to send messages. The journey was very **dangerous**, because anyone caught escaping or helping could be harshly punished.'],'Conductors guide, stations hide, the North Star leads.'],
+['Short Answer','Describe what life was like for enslaved people in the colonies.',['Life for enslaved people in the colonies was **extremely hard and cruel**. They were forced to **work from sunrise to sunset** with **no pay**. In the South, most worked on **plantations** growing **cash crops** like tobacco and rice. In the North, many worked in **homes, shops and on ships**. They lived in **small, crowded cabins** and were given **poor food and clothing**. Enslavers used **harsh punishments** like whipping to control them. **Families could be separated** and sold at any time, and most were **not allowed to learn to read**. Even so, enslaved people **resisted** and kept their **culture, music, faith and families** alive.'],'Hard work, no pay, families split, but they resisted.'],
+['Short Answer','Describe the Middle Passage and the experience of enslaved people on this journey.',['The Middle Passage was the **forced voyage** that carried **enslaved Africans across the Atlantic Ocean** to the **Americas**. It was the **second (middle) leg** of the **Triangle Trade**. Africans were **captured**, taken to the coast, and **forced onto ships**. Below deck, people were **chained together** and **packed so tightly** they could barely move. The trip could take **about two months**, with **little food or water** and terrible heat. **Disease spread quickly** because of the dirty, crowded conditions. **Many people died**, about **1 in 7**. Some people **resisted** by fighting back or **refusing to eat**.'],'Chained, crowded, sick: Africa to the Americas.'],
+['Short Answer','Describe what life was like for colonists settling in the British colonies. Why did they leave England, what hardships did they face, and how did they survive?',['Colonists left England for many reasons. Some, like the **Pilgrims and Puritans**, wanted **religious freedom** because they faced **persecution**. Others wanted **land**, **money** or a **fresh start**. The trip across the **Atlantic Ocean** was long and dangerous. Once they arrived, colonists faced **disease, hunger and harsh winters**. In Jamestown, most colonists died during the **"Starving Time,"** and about **half of the Pilgrims died** in their first winter. They survived with **help from Native Americans**, like **Squanto**, who taught the Pilgrims to **plant corn** using fish as fertilizer. Strong leaders like **John Smith** ("work or don\'t eat"), and growing **tobacco** for money, also helped the colonies succeed.'],'Why: freedom + land. Hard: hunger + disease. Survived: Native American help.'],
+['Short Answer','Describe the Triangular Trade: what it was, how it worked, and who was involved.',['The Triangular Trade was a **three-part trade route** across the **Atlantic Ocean** between **Europe, Africa and the Americas**. On the first leg, ships carried **manufactured goods** like guns, cloth and rum **from Europe to Africa**. There, the goods were traded for **enslaved Africans**. On the second leg, called the **Middle Passage**, enslaved people were **shipped to the Americas**. They were sold to work on **plantations**. On the third leg, ships carried **cash crops and raw materials** like **sugar, tobacco and cotton** back **to Europe**. **European merchants**, **African traders**, **colonial plantation owners** and **ship captains** all took part. The trade made some people rich, but it **caused terrible suffering** for millions of enslaved Africans.'],'Goods ➝ People ➝ Crops, all around the Atlantic.']
+];
+const SECS=['All','People','Concepts','Places','Short Answer'];
+let sec='All';
+const chips=document.getElementById('chips'),cards=document.getElementById('cards'),q=document.getElementById('q'),hide=document.getElementById('hide');
+chips.innerHTML=SECS.map(s=>`<button class="chip" data-s="${s}" aria-pressed="${s===sec}">${s}</button>`).join('');
+const para=t=>t.startsWith('<ul')?h(t):`<p>${h(t)}</p>`;
+function render(){
+  const term=q.value.trim().toLowerCase();
+  const list=C.filter(c=>(sec==='All'||c[0]===sec)&&(!term||(c[1]+c[2].join(' ')).toLowerCase().includes(term)));
+  let out='',last='';
+  list.forEach(c=>{const i=C.indexOf(c);if(c[0]!==last){out+=`<h2 class="sec">${c[0]}</h2>`;last=c[0]}
+    out+=`<article class="card" data-i="${i}"><h3>${c[1]}</h3><button class="reveal">Tap to show answer</button><div class="a">${c[2].map(para).join('')}<div class="tip">${T}<span><b>Memory tip:</b> ${c[3]}</span></div></div></article>`});
+  cards.innerHTML=out||'<p class="empty">No cards match that search.</p>';
+}
+chips.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;sec=b.dataset.s;chips.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));render()};
+q.oninput=render;
+hide.onchange=()=>{document.getElementById('study').classList.toggle('hide',hide.checked);cards.querySelectorAll('.open').forEach(c=>c.classList.remove('open'))};
+cards.onclick=e=>{const b=e.target.closest('.reveal');if(b)b.closest('.card').classList.add('open')};
+render();
+
+// QUIZ
+const Q=[
+['Who were colonists?',['People from Europe who settled in the colonies','Sailors who never left England','Native Americans','Spanish explorers'],0,'Colonists left Europe (mostly England) to live in the colonies.'],
+['Which leader escaped slavery and guided about 70 people to freedom?',['Pocahontas','Harriet Tubman','John Winthrop','John White'],1,'Harriet Tubman, called "Moses," was a conductor on the Underground Railroad.'],
+['What did an abolitionist want?',['More colonies','Higher taxes','To end slavery','To return to England'],2,'Abolish = end. Abolitionists wanted to end slavery.'],
+['Who believed in separation of church and state and founded Rhode Island?',['Roger Williams','John Smith','John Winthrop','Squanto'],0,'Roger Williams was banished from Massachusetts and founded Rhode Island.'],
+['John Winthrop wanted Massachusetts Bay to be a…',['"Lost Colony"','"City upon a hill"','"Breadbasket"','"Starving Time"'],1,'Winthrop wanted a model Puritan community, a "city upon a hill."'],
+['What does persecution mean?',['A perfect society','Trading goods','Being treated cruelly or unfairly because of your beliefs','A type of crop'],2,'The Pilgrims faced persecution for their religion.'],
+['What is a utopia?',['A large farm','A perfect place or society','A ship','A colony law'],1,'Utopia = an imagined perfect place.'],
+['The Triangle Trade connected which three places?',['England, France, Spain','Europe, Africa, the Americas','Asia, Africa, Europe','Canada, Mexico, Virginia'],1,'Goods ➝ People ➝ Crops between Europe, Africa and the Americas.'],
+['What was the Middle Passage?',['The trip of enslaved Africans across the Atlantic','A road through the Middle Colonies','The Pilgrims\' trip on the Mayflower','A secret tunnel'],0,'It was the middle leg of the Triangle Trade, from Africa to the Americas.'],
+['How was indentured servitude different from slavery?',['Indentured servants were never paid back','Indentured servants worked for a set number of years, then were free','Indentured servants worked for life','There was no difference'],1,'Indentured = "in for a while" (4 to 7 years). Slavery = for life.'],
+['Which was a way enslaved people resisted slavery?',['Escaping on the Underground Railroad','Voting in elections','Writing laws','Becoming governors'],0,'They escaped, worked slowly, broke tools and sometimes revolted.'],
+['Where did most enslaved people in the colonies live and work?',['New England fishing towns','Southern plantations','Ships at sea','England'],1,'The South had many more enslaved people, working on large plantations.'],
+['What is an economy?',['A type of government','How a place makes, buys, sells and trades goods','A church','A colony\'s army'],1,'Economy = money, jobs and trade.'],
+['New England\'s economy was mostly based on…',['Tobacco and rice','Fishing, shipbuilding and trade','Gold mining','Cotton plantations'],1,'Rocky soil and cold winters meant ships and fish.'],
+['Which colonies were called the "breadbasket colonies"?',['Southern','New England','Middle','Roanoke'],2,'The Middle Colonies grew lots of wheat and grain.'],
+['Which is a cash crop?',['Tobacco','Seaweed','Pine cones','Grass'],0,'Cash crops like tobacco, rice and indigo were grown to sell.'],
+['What happened to the Roanoke colony?',['It became Jamestown','The colonists disappeared','It was sold to Spain','It became Rhode Island'],1,'It\'s the "Lost Colony." John White found only the word CROATOAN.'],
+['What were the first two successful English colonies?',['Roanoke and Plymouth','Jamestown and Plymouth','Boston and New York','Georgia and Maryland'],1,'Jamestown (1607) and Plymouth (1620).'],
+['Which plant helped Jamestown succeed?',['Corn','Cotton','Tobacco','Wheat'],2,'John Rolfe grew tobacco and sold it in England.'],
+['Why did the Pilgrims come to Plymouth?',['To find gold','For religious freedom','To join the army','To trade furs only'],1,'They were persecuted in England and wanted to worship their own way.'],
+['Which ocean did colonists cross to reach America?',['Pacific','Indian','Arctic','Atlantic'],3,'The Atlantic Ocean lies between England and America.'],
+['How many British colonies were there eventually?',['7','10','13','50'],2,'13 colonies, like the 13 stripes on the flag.'],
+['Enslaved Black men, women and children were taken from which continent?',['Asia','Africa','Europe','South America'],1,'Mostly from West Africa.'],
+['What was a plantation?',['A very large farm that grew cash crops','A small garden','A church','A ship'],0,'Plantations used the forced labor of many enslaved people.']
+];
+const box=document.getElementById('qbox');
+let order,n,score,missed,locked;
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function start(){order=shuf(Q.map((_,i)=>i));n=0;score=0;missed=[];show()}
+function show(){
+  locked=false;const k=Q[order[n]];const opts=shuf(k[1].map((t,i)=>({t,i})));
+  box.innerHTML=`<div class="qtop"><span>Question ${n+1} of ${Q.length}</span><span>Score: ${score}</span></div><div class="bar"><i style="width:${n/Q.length*100}%"></i></div><h2>${k[0]}</h2>${opts.map(o=>`<button class="opt" data-i="${o.i}">${o.t}</button>`).join('')}<div id="after"></div>`;
+}
+box.onclick=e=>{
+  const o=e.target.closest('.opt');
+  if(o&&!locked){locked=true;const k=Q[order[n]],pick=+o.dataset.i,ok=pick===k[2];
+    if(ok)score++;else missed.push(order[n]);
+    box.querySelectorAll('.opt').forEach(b=>{b.disabled=true;if(+b.dataset.i===k[2])b.classList.add('right');else if(b===o)b.classList.add('wrong')});
+    box.querySelector('.qtop span:last-child').textContent='Score: '+score;
+    document.getElementById('after').innerHTML=`<p class="fb"><b class="${ok?'':'x'}">${ok?'Correct!':'Not quite.'}</b> ${k[3]}</p><button class="next" id="nx">${n+1<Q.length?'Next question':'See my score'}</button>`;
+    document.getElementById('nx').focus();return}
+  if(e.target.id==='nx'){n++;n<Q.length?show():done()}
+  if(e.target.id==='again')start();
+};
+function done(){
+  const pct=Math.round(score/Q.length*100);
+  const msg=pct>=90?'Amazing! You\'re ready.':pct>=70?'Great job! Review the ones you missed.':'Good try! Go back to the Study tab and try again.';
+  box.innerHTML=`<p class="big">${score}/${Q.length}</p><h2 style="margin-top:8px">${msg}</h2>${missed.length?`<div class="review"><b>Review these:</b><ul>${missed.map(i=>`<li>${Q[i][0]} <mark>${Q[i][1][Q[i][2]]}</mark></li>`).join('')}</ul></div>`:''}<button class="next" id="again" style="margin-top:12px">Try again</button>`;
+}
+start();
+
+// TABS
+const tabS=document.getElementById('tab-study'),tabQ=document.getElementById('tab-quiz');
+function view(v){const quiz=v==='quiz';document.getElementById('study').style.display=quiz?'none':'block';document.getElementById('quiz').style.display=quiz?'block':'none';tabS.setAttribute('aria-selected',!quiz);tabQ.setAttribute('aria-selected',quiz)}
+tabS.onclick=()=>{location.hash='study'};tabQ.onclick=()=>{location.hash='quiz'};
+addEventListener('hashchange',()=>view(location.hash.slice(1)));
+view(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
